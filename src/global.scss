@@ -35,3 +35,35 @@
 /* @import "@ionic/angular/css/palettes/dark.always.css"; */
 /* @import "@ionic/angular/css/palettes/dark.class.css"; */
 @import '@ionic/angular/css/palettes/dark.system.css';
+
+ion-app, ion-page {
+  height: 100%;
+  background-color: #9179EE;
+}
+
+ion-tabs {
+  --background: #9179EE;
+  background-color: #9179EE;
+}
+
+ion-app,
+ion-content,
+ion-router-outlet {
+  --background: var(--ion-background-color);
+  background: var(--ion-background-color);
+}
+
+ion-content,
+ion-header,
+ion-title,
+ion-label,
+h1, h2, h3, h4, h5, h6, p, span {
+  color: white;
+}
+
+ion-header,
+ion-toolbar {
+  --background: var(--ion-background-color);; /* same purple */
+  background: var(--ion-background-color);;   /* fallback for iOS condensed headers */
+  --ion-toolbar-background: var(--ion-background-color);;
+}

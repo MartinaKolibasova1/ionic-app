@@ -1,0 +1,78 @@
+.example-content {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+}
+
+/* ----- Outer container ----- */
+.streams-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+/* ----- Scrollable list container ----- */
+.streams-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px; /* gap-y-4 (4 * 4px = 16px) */
+  flex-grow: 1;
+  min-height: 0;
+  overflow: auto;
+  padding: 0 16px; /* px-4 */
+  margin-top: 12px; /* mt-3 (3 * 4px = 12px) */
+}
+
+.stream-card {
+  display: flex;
+  align-items: center;
+  gap: 20px; /* same as Tailwind gap-x-5 */
+  background-color: #563690; /* similar to bg-deeppurple */
+  color: white;
+  border-radius: 12px; /* rounded-xl */
+  padding: 16px; /* p-4 */
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.stream-card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.stream-image-wrapper {
+  flex-shrink: 0;
+}
+
+.stream-image {
+  width: 80px; /* w-20 (20 * 4px = 80px) */
+  aspect-ratio: 1 / 1; /* aspect-square */
+  object-fit: cover;
+  border-radius: 8px; /* rounded-3 */
+}
+
+.stream-info {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.stream-title {
+  font-size: 1rem; /* text-md */
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.stream-tag {
+  font-size: 0.875rem; /* text-sm */
+  opacity: 0.9;
+  margin-bottom: 4px;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 16px;
+  color: #555;
+}
+

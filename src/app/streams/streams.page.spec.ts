@@ -1,0 +1,18 @@
+import { ComponentFixture, TestBed } from '@angular/core/testing';
+
+import { StreamsPage } from './streams.page';
+
+describe('HomePage', () => {
+  let component: StreamsPage;
+  let fixture: ComponentFixture<StreamsPage>;
+
+  beforeEach(async () => {
+    fixture = TestBed.createComponent(StreamsPage);
+    component = fixture.componentInstance;
+    fixture.detectChanges();
+  });
+
+  it('should create', () => {
+    expect(component).toBeTruthy();
+  });
+});

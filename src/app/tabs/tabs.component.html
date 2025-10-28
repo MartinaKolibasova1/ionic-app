@@ -1,0 +1,16 @@
+<ion-tabs #tabs (ionTabsDidChange)="setCurrentTab()">
+  <ion-tab-bar slot="bottom">
+    <ion-tab-button tab="streams" [routerLink]="['/tabs/streams']">
+      <ion-icon src="../../assets/icons/streamicon.svg" [ngClass]="{'selected': selectedTab === 'streams'}"></ion-icon>
+      Streams
+    </ion-tab-button>
+    <ion-tab-button tab="beeps" [routerLink]="['/tabs/beeps']">
+      <ion-icon src="../../assets/icons/notificationIcon.svg" [ngClass]="{'selected': selectedTab === 'beeps'}"></ion-icon>
+      Beeps
+    </ion-tab-button>
+    <ion-tab-button tab="search" [routerLink]="['/tabs/search']">
+      <ion-icon name="search" [ngClass]="{'selected': selectedTab === 'search'}"></ion-icon>
+      Search
+    </ion-tab-button>
+  </ion-tab-bar>
+</ion-tabs>

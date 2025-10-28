@@ -1,0 +1,18 @@
+ion-tab-bar, ion-tab-button{
+  background-color: #9179EE;
+  color: white;
+}
+
+ion-tab-bar {
+  height: 70px;
+  --background: #9179EE;
+}
+
+ion-icon {
+  fill: #563690;
+
+  &.selected {
+    fill: white;
+  }
+}
+
