@@ -67,3 +67,8 @@ ion-toolbar {
   background: var(--ion-background-color);;   /* fallback for iOS condensed headers */
   --ion-toolbar-background: var(--ion-background-color);;
 }
+
+:root {
+  --ion-safe-area-bottom: env(safe-area-inset-bottom);
+  --ion-safe-area-top: env(safe-area-inset-top);
+}

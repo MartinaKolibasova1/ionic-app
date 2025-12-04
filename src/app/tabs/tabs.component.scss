@@ -4,7 +4,6 @@ ion-tab-bar, ion-tab-button{
 }
 
 ion-tab-bar {
-  height: 70px;
   --background: #9179EE;
 }
 
@@ -16,3 +15,14 @@ ion-icon {
   }
 }
 
+
+ion-tab-bar {
+  height: 70px;
+  /* Remove safe area inset bottom padding to eliminate extra space */
+  padding-bottom: 0 !important;
+  --padding-bottom: 0 !important;
+  margin-bottom: 0 !important;
+  /* Override Ionic's default safe area inset */
+  --ion-safe-area-bottom: 0 !important;
+  bottom: 0 !important;
+}
